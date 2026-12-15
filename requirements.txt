@@ -1,0 +1,18 @@
+# Core (needed for --demo mode on any computer)
+pyyaml>=6.0
+requests>=2.31
+
+# Face recognition (OpenCV YuNet + SFace)
+opencv-python>=4.8        # use opencv-python-headless on a Pi without a desktop
+numpy>=1.24
+
+# Smart home control over MQTT
+paho-mqtt>=2.0
+
+# Offline speech recognition and text-to-speech (optional)
+vosk>=0.3.45
+sounddevice>=0.4.6
+pyttsx3>=2.90
+
+# Tests
+pytest>=7.0
